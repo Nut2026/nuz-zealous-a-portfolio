@@ -36,6 +36,15 @@
     "comments": 10
   },
   {
+    "title": "feat(icon): update `LICENSE.md` file icon",
+    "url": "https://github.com/vscode-icons/vscode-icons/pull/4437",
+    "number": 4437,
+    "repo": "vscode-icons/vscode-icons",
+    "created_at": "2026-10-23T11:00:32Z",
+    "merged_at": "2026-12-03T14:46:42Z",
+    "comments": 4
+  },
+  {
     "title": "refactor(icons): use `filenamesGlob` and `extensionsGlob` for `readme`",
     "url": "https://github.com/vscode-icons/vscode-icons/pull/4436",
     "number": 4436,
