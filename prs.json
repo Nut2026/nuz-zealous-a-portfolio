@@ -9,6 +9,15 @@
     "comments": 8
   },
   {
+    "title": "fix(evolution): implement stantler to wyrdeer evolution",
+    "url": "https://github.com/h0tp-ftw/ankimon/pull/1083",
+    "number": 1083,
+    "repo": "h0tp-ftw/ankimon",
+    "created_at": "2026-12-01T06:05:47Z",
+    "merged_at": "2026-12-07T11:11:36Z",
+    "comments": 7
+  },
+  {
     "title": "fix(ci): pin runner to Ubuntu 22.04 for Python 3.9 compatibility",
     "url": "https://github.com/h0tp-ftw/ankimon/pull/1056",
     "number": 1056,
