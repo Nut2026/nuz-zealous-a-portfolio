@@ -1,5 +1,14 @@
 [
   {
+    "title": "fix(mega): correct 36 mega evolutions' abilities; add mega meowstic and fix mega zygarde's base id",
+    "url": "https://github.com/h0tp-ftw/ankimon/pull/1134",
+    "number": 1134,
+    "repo": "h0tp-ftw/ankimon",
+    "created_at": "2026-12-18T01:32:56Z",
+    "merged_at": "2026-12-18T09:09:00Z",
+    "comments": 6
+  },
+  {
     "title": "update(starters): clarify starter availability in always catch tiers",
     "url": "https://github.com/h0tp-ftw/ankimon/pull/1102",
     "number": 1102,
