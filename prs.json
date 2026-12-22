@@ -1,5 +1,14 @@
 [
   {
+    "title": "refactor: separate concerns for ankimon `poke engine` hooks to `src/poke_engine_hooks/`",
+    "url": "https://github.com/h0tp-ftw/ankimon/pull/1190",
+    "number": 1190,
+    "repo": "h0tp-ftw/ankimon",
+    "created_at": "2026-12-21T00:59:39Z",
+    "merged_at": "2026-12-22T06:12:55Z",
+    "comments": 5
+  },
+  {
     "title": "fix(mega): correct 36 mega evolutions' abilities; add mega meowstic and fix mega zygarde's base id",
     "url": "https://github.com/h0tp-ftw/ankimon/pull/1134",
     "number": 1134,
