@@ -1,5 +1,14 @@
 [
   {
+    "title": "fix(abilities): fully implement 31 broken abilities",
+    "url": "https://github.com/h0tp-ftw/ankimon/pull/1274",
+    "number": 1274,
+    "repo": "h0tp-ftw/ankimon",
+    "created_at": "2026-12-23T00:23:07Z",
+    "merged_at": "2026-12-24T07:54:57Z",
+    "comments": 5
+  },
+  {
     "title": "refactor: separate concerns for ankimon `poke engine` hooks to `src/poke_engine_hooks/`",
     "url": "https://github.com/h0tp-ftw/ankimon/pull/1190",
     "number": 1190,
