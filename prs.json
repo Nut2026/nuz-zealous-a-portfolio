@@ -1,5 +1,14 @@
 [
   {
+    "title": "add(feature): item wishlist and wishlist item received popup",
+    "url": "https://github.com/h0tp-ftw/ankimon/pull/1277",
+    "number": 1277,
+    "repo": "h0tp-ftw/ankimon",
+    "created_at": "2026-12-23T02:50:57Z",
+    "merged_at": "2026-12-26T02:44:27Z",
+    "comments": 10
+  },
+  {
     "title": "fix(abilities): fully implement 31 broken abilities",
     "url": "https://github.com/h0tp-ftw/ankimon/pull/1274",
     "number": 1274,
